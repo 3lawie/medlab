@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedLab — 5. Classic Report</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#e8e6df;color:#3f3a33}
+  .paper{background:#fdfcf9;border:1px solid #d8d4c8;box-shadow:0 2px 8px rgba(60,50,30,.08)}
+  .serif{font-family:'Amiri',serif}
+  .num{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<header class="bg-[#2d4a3e] text-white">
+  <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full border-2 border-[#c9a86a] grid place-items-center serif font-bold text-lg text-[#e8d5b0]">M</div>
+      <div><p class="serif font-bold text-lg">MedLab — مختبرات ميد لاب</p><p class="text-[11px] text-[#a8c0b4]">عيادة الشفاء · تحاليل طبية معتمدة</p></div>
+    </div>
+    <nav class="flex items-center gap-5 text-sm text-[#cfe0d6]">
+      <a class="text-white font-semibold border-b border-[#c9a86a] pb-1">لوحة التحكم</a><a>المرضى</a><a>النتائج</a>
+      <span class="text-[#8fa89b]">|</span><span>د. سارة أحمد</span><span class="text-xs">English</span>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-6 py-8 space-y-8">
+  <div class="grid grid-cols-4 gap-4 text-center">
+    <div class="paper p-4"><p class="serif text-3xl font-bold text-[#2d4a3e] num">128</p><p class="text-xs text-stone-500 mt-1">مريض</p></div>
+    <div class="paper p-4"><p class="serif text-3xl font-bold text-[#2d4a3e] num">14</p><p class="text-xs text-stone-500 mt-1">نتيجة اليوم</p></div>
+    <div class="paper p-4"><p class="serif text-3xl font-bold text-[#8a6d3b] num">3</p><p class="text-xs text-stone-500 mt-1">مسودة</p></div>
+    <div class="paper p-4 border-[#a94442]"><p class="serif text-3xl font-bold text-[#a94442] num">2</p><p class="text-xs text-[#a94442] mt-1">قيمة حرجة ⚠</p></div>
+  </div>
+
+  <section class="paper">
+    <header class="px-6 py-3 border-b-2 border-[#2d4a3e] flex items-center justify-between">
+      <h2 class="serif font-bold text-[#2d4a3e]">سجل المرضى</h2>
+      <button class="text-xs px-4 py-1.5 bg-[#2d4a3e] text-white rounded-sm serif font-bold">تسجيل مريض جديد +</button>
+    </header>
+    <table class="w-full text-sm">
+      <thead><tr class="text-right text-xs text-stone-500 border-b border-stone-300 bg-[#f4f2ea]">
+        <th class="px-6 py-2">الاسم</th><th class="px-4 py-2">العمر</th><th class="px-4 py-2">الجنس</th><th class="px-4 py-2">آخر تحليل</th><th class="px-6 py-2">الحالة</th>
+      </tr></thead>
+      <tbody class="divide-y divide-stone-200">
+        <tr><td class="px-6 py-3 font-semibold text-stone-800">أحمد محمد السيد</td><td class="num px-4">36</td><td class="px-4">ذكر</td><td class="px-4 text-stone-500">صورة دم — اليوم</td><td class="px-6"><span class="text-[11px] px-2 py-0.5 border border-[#a94442] text-[#a94442] font-bold">⚠ حرجة</span></td></tr>
+        <tr><td class="px-6 py-3 font-semibold text-stone-800">منى خالد</td><td class="num px-4">29</td><td class="px-4">أنثى</td><td class="px-4 text-stone-500">استقلاب — اليوم</td><td class="px-6"><span class="text-[11px] px-2 py-0.5 border border-[#a94442] text-[#a94442] font-bold">⚠ حرجة</span></td></tr>
+        <tr><td class="px-6 py-3 font-semibold text-stone-800">يوسف عمر</td><td class="num px-4">52</td><td class="px-4">ذكر</td><td class="px-4 text-stone-500">دهون — أمس</td><td class="px-6"><span class="text-[11px] px-2 py-0.5 border border-[#2d6a4f] text-[#2d6a4f] font-bold">✓ طبيعي</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="paper border-[#a94442]">
+    <header class="px-6 py-3 border-b border-[#e0c9c9] bg-[#faf3f3] flex items-center gap-2">
+      <span class="text-[#a94442]">⚠</span><h2 class="serif font-bold text-[#a94442]">قيم حرجة تستلزم الاتصال بالمريض</h2>
+    </header>
+    <div class="divide-y divide-stone-200 text-sm">
+      <div class="px-6 py-3 flex items-center justify-between">
+        <div><span class="font-semibold text-stone-800">أحمد محمد السيد</span> <span class="text-stone-400">· صورة الدم الشاملة</span></div>
+        <div class="flex items-center gap-3"><span class="num font-bold text-[#a94442]">HGB 20.5 g/dL</span><button class="text-[#2d4a3e] serif font-bold underline">عرض التقرير</button></div>
+      </div>
+      <div class="px-6 py-3 flex items-center justify-between">
+        <div><span class="font-semibold text-stone-800">منى خالد</span> <span class="text-stone-400">· لوحة الاستقلاب</span></div>
+        <div class="flex items-center gap-3"><span class="num font-bold text-[#a94442]">K 6.4 mmol/L</span><button class="text-[#2d4a3e] serif font-bold underline">عرض التقرير</button></div>
+      </div>
+    </div>
+  </section>
+  <!-- ═══ Screen B: formal report (print-paper) ═══ -->
+  <section class="paper">
+    <header class="px-8 py-5 border-b-2 border-[#2d4a3e] text-center relative">
+      <p class="serif text-xl font-bold text-[#2d4a3e]">تقرير نتائج المختبر</p>
+      <p class="text-[11px] text-stone-500 mt-1 tracking-wide">LABORATORY TEST REPORT</p>
+      <div class="absolute top-5 right-8 text-left text-[11px] text-stone-500 leading-relaxed">
+        <p>رقم التقرير: <span class="num">ML-2026-0817</span></p>
+        <p>التاريخ: <span class="num">2026-08-08</span></p>
+      </div>
+      <div class="absolute top-5 left-8 text-right text-[11px] text-stone-500 leading-relaxed">
+        <p>المريض: أحمد محمد السيد</p>
+        <p><span class="num">36</span> سنة · ذكر</p>
+      </div>
+    </header>
+    <div class="px-8 py-4">
+      <p class="serif font-bold text-[#2d4a3e] border-b border-stone-300 pb-2 mb-1">صورة الدم الشاملة — Complete Blood Count</p>
+      <table class="w-full text-sm">
+        <thead><tr class="text-right text-xs text-stone-500 border-b border-stone-300">
+          <th class="py-2 font-medium">اسم التحليل</th><th class="py-2 font-medium">النتيجة</th><th class="py-2 font-medium">الوحدة</th><th class="py-2 font-medium">النطاق المرجعي</th><th class="py-2 font-medium">ملاحظة</th>
+        </tr></thead>
+        <tbody class="divide-y divide-stone-200 num">
+          <tr class="bg-[#faf3f3]"><td class="py-2.5 text-stone-800">الهيموغلوبين Hemoglobin</td><td class="font-bold text-[#a94442]">20.5</td><td class="text-stone-500">g/dL</td><td class="text-stone-500">13.2 – 16.6</td><td class="text-[#a94442] font-bold text-xs">مرتفع حرج High-Critical</td></tr>
+          <tr><td class="py-2.5 text-stone-800">كريات الدم البيضاء WBC</td><td class="font-bold text-[#8a6d3b]">2.0</td><td class="text-stone-500">10^3/µL</td><td class="text-stone-500">3.4 – 9.6</td><td class="text-[#8a6d3b] font-bold text-xs">منخفض Low</td></tr>
+          <tr><td class="py-2.5 text-stone-800">الصفائح الدموية Platelets</td><td class="text-stone-800">250</td><td class="text-stone-500">10^3/µL</td><td class="text-stone-500">150 – 450</td><td class="text-stone-400 text-xs">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <footer class="px-8 py-4 border-t border-stone-300 flex items-end justify-between">
+      <div class="text-[11px] text-stone-500 leading-relaxed">
+        <p>اعتمد النتائج: د. سارة أحمد — ترخيص مزاولة <span class="num">4521</span></p>
+        <p class="mt-1 text-stone-400">هذا التقرير صادر إلكترونياً من نظام MedLab ولا يحتاج توقيعاً يدوياً.</p>
+      </div>
+      <div class="w-20 h-20 border-2 border-dashed border-[#c9a86a] rounded-full grid place-items-center text-[10px] text-[#b3925a] serif -rotate-12">ختم المختبر</div>
+    </footer>
+    <div class="px-8 pb-5 text-left"><button class="text-xs px-5 py-2 bg-[#2d4a3e] text-white rounded-sm serif font-bold">طباعة / تصدير PDF</button></div>
+  </section>
+</main>
+</body>
+</html>

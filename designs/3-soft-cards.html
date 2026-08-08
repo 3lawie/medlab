@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedLab — 3. Soft Cards</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#faf9ff;color:#5b5670}.num{font-variant-numeric:tabular-nums}.card{border-radius:1.25rem;background:#fff;box-shadow:0 6px 24px -8px rgba(120,100,220,.12)}</style>
+</head>
+<body>
+<header class="max-w-6xl mx-auto px-6 pt-6 flex items-center justify-between">
+  <div class="flex items-center gap-3">
+    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-violet-400 to-teal-300 grid place-items-center text-white text-lg font-bold shadow-lg shadow-violet-200">M</div>
+    <div><p class="font-bold text-slate-800 text-lg">MedLab</p><p class="text-[11px] text-slate-400">عيادة الشفاء · صباح الخير د. سارة ☀️</p></div>
+  </div>
+  <div class="flex items-center gap-3 text-sm">
+    <button class="card px-4 py-2 text-slate-500">المرضى</button>
+    <button class="card px-4 py-2 text-slate-500">النتائج</button>
+    <button class="px-4 py-2 rounded-2xl bg-violet-500 text-white font-semibold shadow-lg shadow-violet-200">+ مريض جديد</button>
+    <span class="text-xs text-slate-400">English</span>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-6 py-8 space-y-6">
+  <div class="grid grid-cols-4 gap-5">
+    <div class="card p-5"><div class="w-9 h-9 rounded-xl bg-violet-100 grid place-items-center mb-3">👥</div><p class="num text-3xl font-bold text-slate-800">128</p><p class="text-xs text-slate-400 mt-1">مريض مسجل</p></div>
+    <div class="card p-5"><div class="w-9 h-9 rounded-xl bg-teal-100 grid place-items-center mb-3">🧪</div><p class="num text-3xl font-bold text-slate-800">14</p><p class="text-xs text-slate-400 mt-1">نتيجة اليوم</p></div>
+    <div class="card p-5"><div class="w-9 h-9 rounded-xl bg-amber-100 grid place-items-center mb-3">📝</div><p class="num text-3xl font-bold text-slate-800">3</p><p class="text-xs text-slate-400 mt-1">مسودة معلقة</p></div>
+    <div class="card p-5 border-2 border-rose-200"><div class="w-9 h-9 rounded-xl bg-rose-100 grid place-items-center mb-3">🚨</div><p class="num text-3xl font-bold text-rose-500">2</p><p class="text-xs text-rose-400 mt-1">قيمة حرجة</p></div>
+  </div>
+
+  <div class="grid grid-cols-3 gap-5">
+    <section class="card p-5 col-span-1 border-2 border-rose-100">
+      <h2 class="font-bold text-slate-800 mb-4 flex items-center gap-2">🚨 تنبيهات حرجة</h2>
+      <div class="space-y-3">
+        <div class="rounded-2xl bg-rose-50 p-4">
+          <div class="flex justify-between items-center"><p class="font-semibold text-slate-800 text-sm">أحمد محمد السيد</p><span class="text-[10px] px-2 py-1 rounded-full bg-rose-500 text-white font-bold animate-pulse">حرج ↑↑</span></div>
+          <p class="text-xs text-slate-400 mt-1">CBC · الهيموغلوبين</p>
+          <p class="num text-xl font-bold text-rose-500 mt-1">20.5 <span class="text-xs font-normal">g/dL</span></p>
+        </div>
+        <div class="rounded-2xl bg-rose-50 p-4">
+          <div class="flex justify-between items-center"><p class="font-semibold text-slate-800 text-sm">منى خالد</p><span class="text-[10px] px-2 py-1 rounded-full bg-rose-500 text-white font-bold animate-pulse">حرج ↑↑</span></div>
+          <p class="text-xs text-slate-400 mt-1">BMP · البوتاسيوم</p>
+          <p class="num text-xl font-bold text-rose-500 mt-1">6.4 <span class="text-xs font-normal">mmol/L</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card p-5 col-span-2">
+      <h2 class="font-bold text-slate-800 mb-4">المرضى</h2>
+      <div class="space-y-2">
+        <div class="flex items-center justify-between rounded-2xl border border-slate-100 px-4 py-3 hover:border-violet-200 hover:bg-violet-50/40 transition">
+          <div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-teal-100 text-teal-600 grid place-items-center font-bold text-sm">أ</div><div><p class="font-semibold text-slate-800 text-sm">أحمد محمد السيد</p><p class="text-[11px] text-slate-400">36 سنة · ذكر · CBC اليوم</p></div></div>
+          <span class="text-[11px] px-3 py-1 rounded-full bg-rose-100 text-rose-600 font-semibold">قيمة حرجة</span>
+        </div>
+        <div class="flex items-center justify-between rounded-2xl border border-slate-100 px-4 py-3 hover:border-violet-200 hover:bg-violet-50/40 transition">
+          <div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-violet-100 text-violet-600 grid place-items-center font-bold text-sm">م</div><div><p class="font-semibold text-slate-800 text-sm">منى خالد</p><p class="text-[11px] text-slate-400">29 سنة · أنثى · BMP اليوم</p></div></div>
+          <span class="text-[11px] px-3 py-1 rounded-full bg-rose-100 text-rose-600 font-semibold">قيمة حرجة</span>
+        </div>
+        <div class="flex items-center justify-between rounded-2xl border border-slate-100 px-4 py-3 hover:border-violet-200 hover:bg-violet-50/40 transition">
+          <div class="flex items-center gap-3"><div class="w-9 h-9 rounded-full bg-amber-100 text-amber-600 grid place-items-center font-bold text-sm">ي</div><div><p class="font-semibold text-slate-800 text-sm">يوسف عمر</p><p class="text-[11px] text-slate-400">52 سنة · ذكر · Lipid أمس</p></div></div>
+          <span class="text-[11px] px-3 py-1 rounded-full bg-emerald-100 text-emerald-600 font-semibold">طبيعي</span>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section class="card p-6">
+    <div class="flex items-start justify-between mb-5">
+      <div>
+        <h2 class="font-bold text-slate-800 text-lg">صورة الدم الشاملة (CBC)</h2>
+        <p class="text-xs text-slate-400 mt-1">أحمد محمد السيد · <span class="num">36</span> سنة · ذكر · <span class="num">2026-08-08</span></p>
+      </div>
+      <div class="flex gap-2 items-center">
+        <span class="text-[11px] px-3 py-1.5 rounded-full bg-emerald-100 text-emerald-600 font-semibold">✓ نهائية</span>
+        <button class="px-4 py-2 rounded-2xl bg-violet-500 text-white text-xs font-bold shadow-lg shadow-violet-200">⬇ تصدير PDF</button>
+      </div>
+    </div>
+    <div class="space-y-2 num">
+      <div class="grid grid-cols-5 items-center rounded-2xl bg-rose-50 border-2 border-rose-200 px-4 py-3">
+        <p class="col-span-2 font-semibold text-slate-800 text-sm">الهيموغلوبين (Hgb)</p>
+        <p class="font-bold text-rose-500 text-lg">20.5 <span class="text-[10px] font-normal text-slate-400">g/dL</span></p>
+        <p class="text-xs text-slate-400">13.2 – 16.6</p>
+        <span class="justify-self-end text-[11px] px-3 py-1 rounded-full bg-rose-500 text-white font-bold animate-pulse">حرج ↑↑</span>
+      </div>
+      <div class="grid grid-cols-5 items-center rounded-2xl bg-amber-50 border border-amber-200 px-4 py-3">
+        <p class="col-span-2 font-semibold text-slate-800 text-sm">كريات الدم البيضاء</p>
+        <p class="font-bold text-amber-500 text-lg">2.0 <span class="text-[10px] font-normal text-slate-400">10^3/µL</span></p>
+        <p class="text-xs text-slate-400">3.4 – 9.6</p>
+        <span class="justify-self-end text-[11px] px-3 py-1 rounded-full bg-amber-400 text-white font-bold">منخفض ↓</span>
+      </div>
+      <div class="grid grid-cols-5 items-center rounded-2xl border border-slate-100 px-4 py-3">
+        <p class="col-span-2 font-semibold text-slate-800 text-sm">الصفائح الدموية</p>
+        <p class="font-bold text-slate-700 text-lg">250 <span class="text-[10px] font-normal text-slate-400">10^3/µL</span></p>
+        <p class="text-xs text-slate-400">150 – 450</p>
+        <span class="justify-self-end text-[11px] px-3 py-1 rounded-full bg-emerald-100 text-emerald-600 font-semibold">طبيعي</span>
+      </div>
+    </div>
+    <p class="mt-5 text-[11px] text-slate-400 border-t border-slate-100 pt-3">MedLab · د. سارة أحمد · ترخيص 4521</p>
+  </section>
+</main>
+</body>
+</html>

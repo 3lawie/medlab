@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedLab — 4. Lab Dark</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  body{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:#0a0e14;color:#8b95a5}
+  .mono{font-family:'JetBrains Mono',monospace}
+  .panel{background:#11161f;border:1px solid #1e2632;border-radius:.5rem}
+  .crit{color:#ff4d5e;text-shadow:0 0 14px rgba(255,77,94,.55)}
+</style>
+</head>
+<body>
+<header class="border-b border-[#1e2632] bg-[#0d1219]">
+  <div class="max-w-6xl mx-auto px-5 h-12 flex items-center justify-between text-sm">
+    <div class="flex items-center gap-2">
+      <div class="w-7 h-7 rounded bg-lime-400 text-black grid place-items-center font-bold mono text-xs">M</div>
+      <span class="font-bold text-slate-200 tracking-wide">MEDLAB<span class="text-lime-400">_</span></span>
+      <span class="text-[10px] text-slate-600 mono">v0.1 · clinic:alshifa</span>
+    </div>
+    <nav class="flex items-center gap-4 text-xs mono">
+      <a class="text-lime-400">[dashboard]</a><a class="text-slate-500 hover:text-slate-300">[patients]</a><a class="text-slate-500 hover:text-slate-300">[results]</a>
+      <span class="text-slate-600">dr.sara</span><span class="text-slate-600 cursor-pointer">EN</span>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-5 py-6 space-y-5">
+  <div class="grid grid-cols-4 gap-3 text-xs">
+    <div class="panel p-3"><p class="text-slate-600 mono">patients.total</p><p class="mono text-2xl font-bold text-slate-100 mt-1">128</p></div>
+    <div class="panel p-3"><p class="text-slate-600 mono">results.today</p><p class="mono text-2xl font-bold text-slate-100 mt-1">14</p></div>
+    <div class="panel p-3"><p class="text-slate-600 mono">results.draft</p><p class="mono text-2xl font-bold text-amber-400 mt-1">3</p></div>
+    <div class="panel p-3 border-red-900/60"><p class="text-slate-600 mono">alerts.critical</p><p class="mono text-2xl font-bold crit mt-1">2</p></div>
+  </div>
+
+  <section class="panel border-red-900/50">
+    <header class="px-4 py-2 border-b border-[#1e2632] flex items-center gap-2 text-xs">
+      <span class="w-1.5 h-1.5 bg-red-500 rounded-full animate-ping"></span>
+      <h2 class="mono text-red-400">!! critical_values — immediate review</h2>
+    </header>
+    <div class="divide-y divide-[#1a212c] text-xs mono">
+      <div class="px-4 py-2.5 flex items-center justify-between">
+        <div class="text-slate-300">أحمد محمد السيد <span class="text-slate-600">:: CBC</span></div>
+        <div class="flex items-center gap-3">
+          <span class="crit font-bold">HGB=20.5</span><span class="text-slate-600">ref[13.2..16.6]</span>
+          <span class="px-1.5 py-0.5 bg-red-950 border border-red-700 text-red-400 font-bold">CRIT_HIGH</span>
+          <button class="text-lime-400">[review]</button>
+        </div>
+      </div>
+      <div class="px-4 py-2.5 flex items-center justify-between">
+        <div class="text-slate-300">منى خالد <span class="text-slate-600">:: BMP</span></div>
+        <div class="flex items-center gap-3">
+          <span class="crit font-bold">K=6.4</span><span class="text-slate-600">ref[3.5..5.1]</span>
+          <span class="px-1.5 py-0.5 bg-red-950 border border-red-700 text-red-400 font-bold">CRIT_HIGH</span>
+          <button class="text-lime-400">[review]</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <header class="px-4 py-2 border-b border-[#1e2632] flex items-center justify-between">
+      <h2 class="mono text-xs text-slate-400">patients.list — order:created_at desc</h2>
+      <button class="mono text-[11px] px-2 py-1 bg-lime-400 text-black font-bold rounded-sm">+ new_patient</button>
+    </header>
+    <table class="w-full text-xs mono">
+      <thead><tr class="text-right text-slate-600 border-b border-[#1e2632]"><th class="px-4 py-2 font-medium">name</th><th class="px-3 py-2 font-medium">age</th><th class="px-3 py-2 font-medium">sex</th><th class="px-3 py-2 font-medium">last_result</th><th class="px-4 py-2 font-medium">status</th></tr></thead>
+      <tbody class="divide-y divide-[#161d27]">
+        <tr class="hover:bg-[#151b25]"><td class="px-4 py-2.5 text-slate-200">أحمد محمد السيد</td><td class="px-3">36</td><td class="px-3">M</td><td class="px-3 text-slate-500">CBC@today</td><td class="px-4 text-red-400 font-bold">■ CRITICAL</td></tr>
+        <tr class="hover:bg-[#151b25]"><td class="px-4 py-2.5 text-slate-200">منى خالد</td><td class="px-3">29</td><td class="px-3">F</td><td class="px-3 text-slate-500">BMP@today</td><td class="px-4 text-red-400 font-bold">■ CRITICAL</td></tr>
+        <tr class="hover:bg-[#151b25]"><td class="px-4 py-2.5 text-slate-200">يوسف عمر</td><td class="px-3">52</td><td class="px-3">M</td><td class="px-3 text-slate-500">LIPID@yesterday</td><td class="px-4 text-emerald-400">■ NORMAL</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <header class="px-4 py-3 border-b border-[#1e2632] flex items-start justify-between">
+      <div>
+        <h2 class="mono text-sm text-slate-100 font-bold">result#CBC — صورة الدم الشاملة</h2>
+        <p class="mono text-[10px] text-slate-600 mt-1">patient: أحمد محمد السيد · age:36 · sex:M · collected:2026-08-08</p>
+      </div>
+      <div class="flex gap-2 items-center mono text-[11px]">
+        <span class="px-2 py-1 bg-emerald-950 border border-emerald-700 text-emerald-400">FINAL</span>
+        <button class="px-3 py-1 bg-lime-400 text-black font-bold rounded-sm">export.pdf</button>
+      </div>
+    </header>
+    <table class="w-full text-xs mono">
+      <thead><tr class="text-right text-slate-600 border-b border-[#1e2632]"><th class="px-4 py-2 font-medium">analyte</th><th class="px-3 py-2 font-medium">value</th><th class="px-3 py-2 font-medium">unit</th><th class="px-3 py-2 font-medium">ref</th><th class="px-4 py-2 font-medium">flag</th></tr></thead>
+      <tbody class="divide-y divide-[#161d27]">
+        <tr class="bg-red-950/20"><td class="px-4 py-2.5 text-slate-200">الهيموغلوبين HGB</td><td class="px-3 crit font-bold text-sm">20.5</td><td class="px-3 text-slate-600">g/dL</td><td class="px-3 text-slate-600">13.2..16.6</td><td class="px-4"><span class="px-1.5 py-0.5 bg-red-950 border border-red-700 text-red-400 font-bold animate-pulse">CRIT_HIGH ▲▲</span></td></tr>
+        <tr><td class="px-4 py-2.5 text-slate-200">كريات الدم البيضاء WBC</td><td class="px-3 text-amber-400 font-bold text-sm">2.0</td><td class="px-3 text-slate-600">10^3/µL</td><td class="px-3 text-slate-600">3.4..9.6</td><td class="px-4"><span class="px-1.5 py-0.5 bg-amber-950 border border-amber-700 text-amber-400 font-bold">LOW ▼</span></td></tr>
+        <tr><td class="px-4 py-2.5 text-slate-200">الصفائح PLT</td><td class="px-3 text-slate-100 text-sm">250</td><td class="px-3 text-slate-600">10^3/µL</td><td class="px-3 text-slate-600">150..450</td><td class="px-4"><span class="px-1.5 py-0.5 bg-emerald-950 border border-emerald-800 text-emerald-500">NORMAL</span></td></tr>
+      </tbody>
+    </table>
+    <footer class="px-4 py-2 border-t border-[#1e2632] mono text-[10px] text-slate-600">signed: dr.sara · lic:4521 · medlab.build:2026-08-08</footer>
+  </section>
+</main>
+</body>
+</html>
