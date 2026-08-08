@@ -21,3 +21,5 @@ Using secrets defined in .dev.vars
 [2m12:25:58 PM[22m [33m[1m[vite][22m[39m [33m[2m(ssr)[22m[39m [33mwarning: C:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts?tss-serverfn-split:14:26 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
   Plugin: [35mtanstack-start-core::server-fn:ssr[39m
   File: [36mC:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts?tss-serverfn-split[39m
+[vite] program reload
+[vite] program reload

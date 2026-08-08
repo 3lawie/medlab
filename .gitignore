@@ -7,4 +7,5 @@ src/routeTree.gen.ts
 .env
 .dev.vars
 *.local
+*.log
 .DS_Store
