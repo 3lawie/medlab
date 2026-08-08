@@ -1,0 +1,5 @@
+npm warn deprecated tsconfck@3.1.6: unmaintained
+npm warn deprecated drizzle-kit@1.0.0-beta.22: The 1.0.0-beta line is superseded by the 1.0 release candidate. Install drizzle-kit@rc instead.
+npm warn deprecated drizzle-orm@1.0.0-beta.23: The 1.0.0-beta line is superseded by the 1.0 release candidate. Install drizzle-orm@rc instead.
+
+added 311 packages in 33s

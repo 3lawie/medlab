@@ -1,0 +1,45 @@
+
+> medlab@0.0.0 build
+> vite build
+
+[33mThe plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the [1mresolve.tsconfigPaths[22m option. You can remove the plugin and set [1mresolve.tsconfigPaths: true[22m in your Vite config instead.[39m
+[33mThe plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the [1mresolve.tsconfigPaths[22m option. You can remove the plugin and set [1mresolve.tsconfigPaths: true[22m in your Vite config instead.[39m
+[33mThe plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the [1mresolve.tsconfigPaths[22m option. You can remove the plugin and set [1mresolve.tsconfigPaths: true[22m in your Vite config instead.[39m
+[36mvite v8.2.1 [32mbuilding client environment for production...[36m[39m
+[2Ktransforming...[33m[plugin tanstack-start-core::server-fn:client] C:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts:14:26 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+✓ 190 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/.assetsignore                0.02 kB
+dist/client/assets/index-CJ68-2OS.css    9.89 kB │ gzip:   3.03 kB
+dist/client/assets/routes-BJuqbP_m.js    1.17 kB │ gzip:   0.54 kB
+dist/client/assets/index-UikUJuUu.js   343.53 kB │ gzip: 109.77 kB
+
+[32m✓ built in 1.41s[39m
+[36mvite v8.2.1 [32mbuilding ssr environment for production...[36m[39m
+[2Ktransforming...[33m[plugin tanstack-start-core::server-fn:ssr] C:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts?tss-serverfn-split:14:26 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+[33m[plugin tanstack-start-core::server-fn:ssr] C:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts:14:26 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+✓ 309 modules transformed.
+rendering chunks...
+Using secrets defined in .dev.vars
+computing gzip size...
+dist/server/.dev.vars                                                   0.50 kB
+dist/server/wrangler.json                                               1.31 kB │ gzip:   0.66 kB
+dist/server/.vite/manifest.json                                         3.59 kB │ gzip:   0.73 kB
+dist/server/assets/router-CJ68-2OS.css                                  9.89 kB │ gzip:   3.03 kB
+dist/server/assets/start-5Z2QO8AU.js                                    0.14 kB │ gzip:   0.13 kB
+dist/server/assets/empty-plugin-adapters-D9UWiqvJ.js                    0.22 kB │ gzip:   0.16 kB
+dist/server/assets/_tanstack-start-manifest_v-BxUnxMRK.js               0.58 kB │ gzip:   0.32 kB
+dist/server/assets/i18n-C3BMqg5O.js                                     0.81 kB │ gzip:   0.46 kB
+dist/server/assets/lang.fn-Z_d-gO79.js                                  1.80 kB │ gzip:   0.85 kB
+dist/server/assets/routes-D9Z57y17.js                                   2.11 kB │ gzip:   0.79 kB
+dist/server/assets/dict-DsVKNgcc.js                                     2.30 kB │ gzip:   1.17 kB
+dist/server/assets/createServerFn-B6xwD7pN.js                          14.03 kB │ gzip:   4.30 kB
+dist/server/assets/jsx-runtime-9S0bTTOW.js                             18.11 kB │ gzip:   4.87 kB
+dist/server/assets/request-response-Dqc2mkml.js                        22.74 kB │ gzip:   6.56 kB
+dist/server/assets/schemas-DJxL6Ttj.js                                 81.02 kB │ gzip:  16.74 kB
+dist/server/assets/router-CiXOyLDl.js                                  89.11 kB │ gzip:  21.34 kB
+dist/server/assets/__23tanstack-start-server-fn-resolver-U7hVBVeW.js  158.59 kB │ gzip:  39.34 kB
+dist/server/index.js                                                  637.36 kB │ gzip: 129.85 kB
+
+[32m✓ built in 634ms[39m

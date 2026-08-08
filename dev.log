@@ -1,0 +1,23 @@
+
+> medlab@0.0.0 dev
+> vite dev
+
+[33mThe plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the [1mresolve.tsconfigPaths[22m option. You can remove the plugin and set [1mresolve.tsconfigPaths: true[22m in your Vite config instead.[39m
+Using secrets defined in .dev.vars
+Using secrets defined in .dev.vars
+
+  [32m[1mVITE[22m v8.2.1[39m  [2mready in [0m[1m25109[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3000[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+  [32m➜[39m  [1mDebug[22m:   [2m[33mhttp://localhost:[1m3000[22m[2m/__debug[39m[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mb + enter[22m[2m to list configured Cloudflare bindings[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1me + enter[22m[2m to open local explorer[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mt + enter[22m[2m to start tunnel[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m12:25:57 PM[22m [33m[1m[vite][22m[39m [33m[2m(ssr)[22m[39m [33mwarning: C:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts:14:26 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+  Plugin: [35mtanstack-start-core::server-fn:ssr[39m
+  File: [36mC:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts[39m
+[2m12:25:58 PM[22m [33m[1m[vite][22m[39m [33m[2m(ssr)[22m[39m [33mwarning: C:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts?tss-serverfn-split:14:26 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+  Plugin: [35mtanstack-start-core::server-fn:ssr[39m
+  File: [36mC:/acods/fullstack/webites/huge/cline/medlab/src/lib/i18n/lang.fn.ts?tss-serverfn-split[39m

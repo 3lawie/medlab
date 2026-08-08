@@ -1,0 +1,10 @@
+node_modules
+dist
+.output
+.wrangler
+.tanstack
+src/routeTree.gen.ts
+.env
+.dev.vars
+*.local
+.DS_Store
