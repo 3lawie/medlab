@@ -1,6 +1,6 @@
 import '../index.css'
 import { createRootRoute, Outlet, HeadContent, Scripts } from '@tanstack/react-router'
-import { QueryClientProvider } from '@tanstack/react-query'
+import { QueryClientProvider, type QueryClient } from '@tanstack/react-query'
 import { LangProvider } from '@/lib/i18n'
 import { getLangFn } from '@/lib/i18n/lang.fn'
 import { dirOf } from '@/lib/i18n/dict'
@@ -11,7 +11,9 @@ export const Route = createRootRoute({
 })
 
 function RootLayout() {
-  const { queryClient } = Route.useRouteContext()
+  // Root route context isn't inferred through the router generic (same
+  // limitation closfa hit) — the router always provides queryClient.
+  const { queryClient } = Route.useRouteContext() as unknown as { queryClient: QueryClient }
   const { lang } = Route.useLoaderData()
 
   return (

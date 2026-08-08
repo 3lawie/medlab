@@ -65,6 +65,23 @@ export function rangeFor<T extends RangeInput>(ranges: T[], patient: PatientCont
   return matches.reduce((best, r) => (specificity(r) > specificity(best) ? r : best))
 }
 
+/**
+ * Bulk interpretation at finalize time: every entered value gets its
+ * age/sex-matched range and a stored flag. Unknown component → null flag.
+ */
+export function interpretValues(
+  values: { componentId: string; value: string }[],
+  components: { id: string; ranges: RangeInput[] }[],
+  patient: PatientContext,
+): { componentId: string; value: string; interpretation: Interpretation | null }[] {
+  const byId = new Map(components.map((c) => [c.id, c]))
+  return values.map((v) => {
+    const comp = byId.get(v.componentId)
+    const range = comp ? rangeFor(comp.ranges, patient) : null
+    return { ...v, interpretation: interpret(v.value, range) }
+  })
+}
+
 /** Interpret one stored value against its matched range. */
 export function interpret(value: string, range: RangeInput | null): Interpretation | null {
   if (!range) return null
